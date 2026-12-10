@@ -11,7 +11,7 @@
  *   "companies": [                                   // one or more
  *     { "slug": "imesh", "display_name": "iMesh", "role": "owner" }
  *   ],
- *   "server_url": "https://mcp-server-production-131d.up.railway.app/mcp", // optional
+ *   "server_url": "https://mcp.m-a-c.ai/mcp", // optional
  *   "date_label": "June 2026",                       // optional, defaults to current month/year
  *   "edition": "1.0",                                // optional
  *   "confidential_label": "Confidential — internal use", // optional
@@ -79,7 +79,7 @@ cfg.companies.forEach((c, i) => {
   if (!c.display_name) c.display_name = c.slug;
   if (!c.role || !(c.role in ROLE_RANK)) fail(`companies[${i}].role must be one of viewer|editor|owner|admin (got '${c.role}').`);
 });
-const URL = cfg.server_url || "https://mcp-server-production-131d.up.railway.app/mcp";
+const URL = cfg.server_url || "https://mcp.m-a-c.ai/mcp";
 // Public plugin distribution repo (BEA-172 follow-up). Mirrors just the
 // assembled extensions/plugins/{claude,codex} bundles from the private
 // beauzone/marketing-as-code source repo — no platform internals, no other

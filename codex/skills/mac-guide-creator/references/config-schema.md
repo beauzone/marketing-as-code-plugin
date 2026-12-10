@@ -14,7 +14,7 @@ pass it to the script.
   "companies": [                            // REQUIRED — one or more
     { "slug": "imesh", "display_name": "iMesh", "role": "owner" }
   ],
-  "server_url": "https://mcp-server-production-131d.up.railway.app/mcp", // optional, sensible default
+  "server_url": "https://mcp.m-a-c.ai/mcp", // optional, sensible default
   "date_label": "June 2026",                // optional — defaults to current month + year
   "edition": "1.0",                         // optional
   "confidential_label": "Confidential — internal use", // optional
